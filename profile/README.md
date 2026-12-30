@@ -87,10 +87,6 @@ Bevraag monumentale statussen van het Kadaster en de Rijksdienst voor het Cultur
 
 > MCP-servers geven extra functionaliteiten aan je AI.
 
-##### [mcp-sqlalchemy](https://github.com/woonstadrotterdam/mcp-sqlalchemy)
-
-MCP-server om SQL-database tools beschikbaar te stellen aan je A.I.
-
 ##### [mcp-monumenten](https://github.com/woonstadrotterdam/mcp-monumenten)
 
 MCP-server om monumentale statussen te bevragen met m.b.v. de [monumenten](https://github.com/woonstadrotterdam/monumenten) package.
